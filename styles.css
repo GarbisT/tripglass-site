@@ -1,0 +1,48 @@
+:root {
+  --bg: #EEF2F8; --text: #0B1220; --muted: #4B5568; --faint: #8A94A6;
+  --glass: rgba(255,255,255,.62); --glass-border: rgba(255,255,255,.9); --shadow: rgba(15,30,60,.10);
+  --accent: #2F6FED;
+  --glow-a: rgba(47,111,237,.20); --glow-b: rgba(255,149,0,.14);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #070B14; --text: #F3F6FC; --muted: #A3AEC2; --faint: #667085;
+    --glass: rgba(20,28,45,.55); --glass-border: rgba(255,255,255,.12); --shadow: rgba(0,0,0,.4);
+    --accent: #5B8CFF;
+    --glow-a: rgba(91,140,255,.18); --glow-b: rgba(255,149,0,.08);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  color: var(--text); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(60vw 40vh at 15% 0%, var(--glow-a), transparent 70%),
+                    radial-gradient(50vw 40vh at 100% 30%, var(--glow-b), transparent 70%);
+  background-attachment: fixed;
+}
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+nav.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+nav.top a.brand { font-weight: 700; font-size: 17px; color: var(--text); text-decoration: none; letter-spacing: -.01em; }
+nav.top .links { display: flex; gap: 4px; }
+nav.top .links a { color: var(--muted); text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 999px; }
+nav.top .links a[aria-current="page"] { color: var(--text); background: var(--glass); box-shadow: 0 2px 10px var(--shadow); }
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; letter-spacing: -.02em; margin: 8px 0 4px; }
+.updated { color: var(--faint); font-size: 14px; margin: 0 0 16px; }
+.intro { font-size: 17px; margin: 0 0 24px; }
+.glass {
+  background: var(--glass); border: 1px solid var(--glass-border); border-radius: 20px; padding: 20px;
+  margin-bottom: 12px; box-shadow: 0 8px 24px var(--shadow);
+  backdrop-filter: blur(20px) saturate(1.4); -webkit-backdrop-filter: blur(20px) saturate(1.4);
+}
+h2 { font-size: 17px; margin: 0 0 8px; }
+p, li { color: var(--muted); margin: 0 0 8px; overflow-wrap: anywhere; }
+p:last-child, li:last-child { margin-bottom: 0; }
+ul { padding-left: 20px; margin: 0 0 8px; }
+strong { color: var(--text); font-weight: 600; }
+a { color: var(--accent); }
+footer { text-align: center; color: var(--faint); font-size: 14px; margin-top: 32px; }
+footer a { color: var(--faint); }
+.hero { padding: 32px 0 16px; }
+.hero h1 { font-size: clamp(36px, 9vw, 56px); }
+.hero p { font-size: 18px; max-width: 34em; }
