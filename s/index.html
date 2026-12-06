@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.tripglass.app; base-uri 'none'; form-action 'none'">
+<title>A trip shared with Tripglass</title>
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070B14" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="trip.css">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+<main>
+<nav class="top"><a class="brand" href="../"><img src="../assets/icon-64.png" alt="" width="28" height="28">Tripglass</a></nav>
+<div id="trip" aria-live="polite"><p class="updated">Opening the trip…</p></div>
+<footer>
+<p>This page opens the trip in your browser with the key in the link. Tripglass's server only holds a locked copy it can't read. The link stops working a week after the trip ends, or sooner if the traveller turns it off.</p>
+<p><a href="../privacy.html">Privacy</a></p>
+</footer>
+</main>
+<script src="trip.js"></script>
+</body>
+</html>

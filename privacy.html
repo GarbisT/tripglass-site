@@ -26,12 +26,12 @@
 <main>
 <nav class="top"><a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="28" height="28">Tripglass</a><div class="links"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></div></nav>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated 5 December 2026</p>
-<p class="intro">Tripglass has no account, no ads, no analytics and no servers of its own. Your trips stay on your devices and in your own iCloud, and we never receive them. This policy explains what the app does with your information, where it goes and why.</p>
+<p class="updated">Last updated 6 December 2026</p>
+<p class="intro">Tripglass has no account, no ads and no analytics. Your trips stay on your devices and in your own iCloud, and we never receive them. Our small server is used only by two optional features you switch on yourself, and it only ever holds locked copies it can't read (section 5). This policy explains what the app does with your information, where it goes and why.</p>
 
 <section class="glass"><h2>1. Who is responsible</h2>
-<p>Tripglass is made by Garbis Tapacian ("we"). Contact: <a href="mailto:boogieapps.help@gmail.com">boogieapps.help@gmail.com</a>.</p>
-<p>The app doesn't send us anything on its own. Your information is held by you, on your devices and in your iCloud account, and by the services named below when you use them. We only receive what you send us yourself, such as a problem report (section 8).</p></section>
+<p>Tripglass is made by Garbis Tapacian ("we"). Contact: <a href="mailto:support@tripglass.app">support@tripglass.app</a>.</p>
+<p>The app doesn't send us anything on its own. Your information is held by you, on your devices and in your iCloud account, and by the services named below when you use them. We only receive what you send us yourself, such as a problem report (section 9).</p></section>
 
 <section class="glass"><h2>2. What stays on your devices</h2>
 <ul>
@@ -53,7 +53,15 @@
 <li><strong>Contacts.</strong> When you add a safety contact, the system contact picker opens. Tripglass receives only the name and the phone number or email address of the contact you pick, and saves them with the trip.</li>
 </ul></section>
 
-<section class="glass"><h2>5. Services the app contacts directly</h2>
+<section class="glass"><h2>5. Our server, for two optional features</h2>
+<p>These two features need a server, because they work while the app is closed or for people without the app. The server is run on Cloudflare (Cloudflare, Inc., USA) at api.tripglass.app. It has no accounts: your devices prove they may use your address or link with a random key kept in your iCloud Keychain. Our code keeps no logs of what passes through it.</p>
+<ul>
+<li><strong>Forwarding address</strong> (Settings › Forward bookings). You get a private address such as trip-k3m9x2q7ab@tripglass.app. When an email arrives there, it passes through Cloudflare's email service and our code in readable form only for the moment it takes to lock it with a key that only your devices hold; only the locked copy is stored. Your device collects it, unlocks it, reads the booking on the device and deletes it from the server. Anything not collected is deleted after 14 days. Turning the address off deletes everything waiting and makes new emails to it bounce. Legal basis: providing the feature you asked for (Art. 6(1)(b) GDPR).</li>
+<li><strong>Web link</strong> (a trip's Safety screen). The app sends a trimmed copy of the trip: names of places and plans, times, addresses and map positions, travellers' first names and the local emergency numbers. Booking references, card details, notes, expenses, documents and your medical details are never included. The copy is locked on your device before it leaves; the key is only in the link you send, in the part after the # that browsers never send to a server, so we can't read it. Anyone you give the link to can open it. The copy is replaced when you change the trip, and deleted when you turn the link off, delete the trip, or a week after the trip ends. Legal basis: Art. 6(1)(b) GDPR.</li>
+</ul>
+<p>Cloudflare's processing is covered by its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a> and data processing terms; as with any website, it sees the IP address of each request.</p></section>
+
+<section class="glass"><h2>6. Services the app contacts directly</h2>
 <p>Like any website, these services receive your IP address and technical request details. None of them receives an identifier from us, and we don't receive what they see.</p>
 <ul>
 <li><strong>Apple Maps (Apple, USA).</strong> Shows maps. Places your bookings on the map and finds their time zone: for airports only the three-letter code is sent; for other places, the name and address from the booking. Works out travel times between consecutive cards from their start and end points.</li>
@@ -63,34 +71,34 @@
 </ul>
 <p>Apple's services are covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Where a provider is outside the EU, transfers rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses.</p></section>
 
-<section class="glass"><h2>6. Your calendars</h2>
+<section class="glass"><h2>7. Your calendars</h2>
 <p>If you allow calendar access, Tripglass reads and adds events only in the calendars you pick, on your device. Those calendars sync through whichever account they belong to (for example iCloud, Exchange or Google), under that provider's terms. Tripglass doesn't send calendar events anywhere itself.</p></section>
 
-<section class="glass"><h2>7. Reminders</h2>
+<section class="glass"><h2>8. Reminders</h2>
 <p>Check-in, leave-by and check-out reminders are scheduled on your device. There is no notification server.</p></section>
 
-<section class="glass"><h2>8. Problem reports and crash data</h2>
+<section class="glass"><h2>9. Problem reports and crash data</h2>
 <ul>
 <li><strong>Save crash reports</strong> is off unless you turn it on (Settings › Privacy in the app). When it's on and Tripglass crashes or freezes, the technical report Apple gives the app the next time it opens (MetricKit) is kept on your device for up to 30 days, ten reports at most. These reports describe the app's code at the moment of the problem; they hold no trips or personal details. Turning the setting off deletes them.</li>
 <li><strong>Report a problem</strong> (Settings › About) puts together an email to us: the topics you pick, what you write, any screenshots you add (resized, with location and camera details removed), and, if you leave them switched on, the device details (app version, device model, system version, language, region, time zone, your Tripglass settings and permissions, and how many trips and cards you have, never what's in them) and saved crash reports. You can see the device details before sending and switch either off.</li>
-<li>Nothing is sent until you send the email from your own mail app. We then receive the email, your email address and what you chose to include. Our mailbox is hosted by Google (Gmail, USA). We use reports only to answer you and fix problems, keep them for as long as that takes and no more than two years, and never share them. Legal basis: your consent, given by sending the report (Art. 6(1)(a) GDPR). You can ask us to delete a report at any time.</li>
+<li>Nothing is sent until you send the email from your own mail app. We then receive the email, your email address and what you chose to include. Email to support@tripglass.app is passed on by Cloudflare's email routing to our mailbox, which is hosted by Google (Gmail, USA). We use reports only to answer you and fix problems, keep them for as long as that takes and no more than two years, and never share them. Legal basis: your consent, given by sending the report (Art. 6(1)(a) GDPR). You can ask us to delete a report at any time.</li>
 </ul>
 <p>Separately, if you have chosen in your device's settings to share analytics with app developers, Apple may send us anonymous crash reports. You can change this in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p></section>
 
-<section class="glass"><h2>9. What we never do</h2>
+<section class="glass"><h2>10. What we never do</h2>
 <p>We do not use analytics, advertising or tracking SDKs. We do not sell or share your data. We do not build profiles. We do not ask for your name, email or phone number.</p></section>
 
-<section class="glass"><h2>10. Permissions</h2>
+<section class="glass"><h2>11. Permissions</h2>
 <p>All permissions are optional. Camera: to scan boarding passes and receipts. Calendars: to put trip events in your calendar and bring meetings into your trip. Notifications: for reminders. Photos and contacts are chosen through the system pickers, which don't give Tripglass access to the rest of your library or address book. Tripglass doesn't ask for your location. You can change permissions at any time in your device's settings.</p></section>
 
-<section class="glass"><h2>11. Your rights</h2>
+<section class="glass"><h2>12. Your rights</h2>
 <p>Under the GDPR you have the right to access, correct and delete your data, to restrict or object to processing, to data portability and to withdraw consent at any time. Because your information is on your devices and in your iCloud, you can see, change and delete all of it in the app, or by deleting the app and its iCloud data. For reports you have sent us, or anything else, write to us.</p>
 <p>You can complain to the Office of the Commissioner for Personal Data Protection of Cyprus (<a href="https://www.dataprotection.gov.cy">dataprotection.gov.cy</a>).</p></section>
 
-<section class="glass"><h2>12. Children</h2>
+<section class="glass"><h2>13. Children</h2>
 <p>Tripglass is not directed at children. Parents can add their children as travellers on a family trip; those details stay on the parent's devices and iCloud, like everything else.</p></section>
 
-<section class="glass"><h2>13. Changes</h2>
+<section class="glass"><h2>14. Changes</h2>
 <p>We update this policy whenever the app starts handling data differently, and before any feature that needs our own servers goes live. The date at the top shows the latest version. Important changes are shown in the app.</p></section>
 
 <footer><a href="terms.html">Terms of Use</a> · <a href="./">Tripglass</a></footer>

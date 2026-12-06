@@ -1,0 +1,13 @@
+.now { display: grid; gap: 8px; }
+.now .label { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--faint); margin: 0; }
+.now .what { font-size: 17px; color: var(--text); margin: 0; }
+.day h2 { margin-bottom: 12px; }
+.stop { display: grid; grid-template-columns: 6.5em 1fr; gap: 4px 12px; padding: 10px 0; border-top: 1px solid var(--line, rgba(127,127,127,.18)); }
+.stop:first-of-type { border-top: 0; padding-top: 0; }
+.stop .time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 15px; }
+.stop .kind { font-size: 13px; color: var(--faint); margin: 0; }
+.stop .title { color: var(--text); font-weight: 600; margin: 0; }
+.stop .sub, .stop .where { margin: 0; font-size: 15px; }
+.stop .status { display: inline-block; font-size: 13px; padding: 1px 8px; border-radius: 999px; background: var(--glass); margin-left: 6px; }
+.call { display: inline-block; font-size: 28px; font-weight: 700; color: var(--text); text-decoration: none; margin-right: 12px; }
+.error h1 { font-size: 28px; }
