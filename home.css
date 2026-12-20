@@ -170,13 +170,13 @@ a { color: inherit; }
 .hero { position: relative; background: var(--g0); }
 .hero-media {
   position: relative; overflow: hidden;
-  aspect-ratio: 3 / 4;                     /* phones: crop to the Lisbon hill on the right */
+  aspect-ratio: 3 / 4;                     /* phones: the portrait painting, whole */
   background: #E9A57E;
 }
 .hero-img {
   position: absolute; inset: 0;
   width: 100%; height: 100%;
-  object-fit: cover; object-position: 100% 50%;
+  object-fit: cover; object-position: 50% 50%;
   will-change: transform;
 }
 .hero-media::after {                        /* gentle vignette */
@@ -520,9 +520,10 @@ html.js .reveal.lift {
 }
 .pro-list picture { flex: none; display: block; }
 
-/* Where the painting's own "Tripglass" lettering is in view (600 px and up), the panel leads with
-   the promise instead of repeating the name; the name stays for screen readers. */
-@media (min-width: 600px) {
+/* Both paintings (the wide one, and the portrait one for phones) carry the painted "Tripglass"
+   lettering, so the panel leads with the promise instead of repeating the name; the name stays
+   for screen readers. */
+@media all {
   .hero-title span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .hero-title img { width: 64px; height: 64px; border-radius: 15px; }
   .hero-sub { margin-top: 14px; font-size: clamp(26px, 2.6vw, 38px); font-weight: 750; line-height: 1.12; letter-spacing: -.02em; color: var(--ink, inherit); }

@@ -22,7 +22,8 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F7E9CF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15132A" media="(prefers-color-scheme: dark)">
-<link rel="preload" as="image" href="media/hero/header.webp" fetchpriority="high">
+<link rel="preload" as="image" href="media/hero/phone-768.webp" imagesrcset="media/hero/phone-768.webp 768w, media/hero/phone.webp 1536w" imagesizes="100vw" media="(max-width: 599px)" fetchpriority="high">
+<link rel="preload" as="image" href="media/hero/header.webp" media="(min-width: 600px)" fetchpriority="high">
 <link rel="stylesheet" href="home.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="home.js" defer></script>
@@ -48,8 +49,11 @@
 
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-media">
-    <img class="hero-img" src="media/hero/header.webp" width="3200" height="1372" fetchpriority="high"
-         alt="A painted Lisbon riverside at golden hour, with a cream ticket, a flight card and a hotel card joined by a glowing route line above the rooftops.">
+    <picture>
+      <source media="(max-width: 599px)" srcset="media/hero/phone-768.webp 768w, media/hero/phone.webp 1536w" sizes="100vw" width="1536" height="2048">
+      <img class="hero-img" src="media/hero/header.webp" width="3200" height="1372" fetchpriority="high"
+           alt="A painted Lisbon riverside at golden hour, with a cream ticket, a flight card and a hotel card joined by a glowing route line above the rooftops.">
+    </picture>
   </div>
   <div class="hero-panel glass glass-strong">
     <p class="eyebrow">iPhone · iPad · Mac · Apple Watch</p>
