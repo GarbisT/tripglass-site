@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Tripglass · Every booking, one timeline</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://tripglass.app/ticket/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tripglass">
+<meta property="og:title" content="Tripglass · Every booking, one timeline">
+<meta property="og:description" content="Tripglass turns your bookings into one calm timeline of your trip, on iPhone, iPad, Mac and Apple Watch. No account, no ads, read on your device.">
+<meta property="og:url" content="https://tripglass.app/ticket/">
+<meta property="og:image" content="https://tripglass.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Tripglass app icon, a ticket with a route printed on it, beside the words Your trip, one timeline.">
+<meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Tripglass reads your bookings on your device and lays your whole trip out as one calm timeline, on iPhone, iPad, Mac and Apple Watch.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#E0533B" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070B16" media="(prefers-color-scheme: dark)">
+    <link rel="apple-touch-icon" href="../media/icon-512.webp">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <svg class="hero__sky" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <path class="sky-route" pathLength="1" d="M-40 610 C 220 600, 260 380, 520 400 S 860 160, 1240 120" />
+      <path class="sky-route sky-route--2" pathLength="1" d="M-40 180 C 180 120, 360 260, 600 230 S 980 40, 1240 70" />
+    </svg>
+
+    <nav class="topbar" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Tripglass, back to top">
+        <img src="../media/icon-512.webp" alt="" width="40" height="40">
+        <span>Tripglass</span>
+      </a>
+      <ul class="topbar__links">
+        <li><a href="#bookings">How it works</a></li>
+        <li><a href="#devices">Devices</a></li>
+        <li><a href="#pro">Pro</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero__stage" id="top">
+      <div class="ticket ticket--hero" data-ticket>
+        <div class="part part--main">
+          <div class="pass-head">
+            <span class="airline">
+              <img src="../media/icon-512.webp" alt="" width="56" height="56">
+              <span class="airline__name">Tripglass<small>Boarding pass</small></span>
+            </span>
+            <picture class="sticker sticker--hero" style="--r:8deg">
+              <source srcset="../media/art-dark/flight.webp" media="(prefers-color-scheme: dark)">
+              <img src="../media/art/flight.webp" alt="" width="467" height="394" fetchpriority="high">
+            </picture>
+          </div>
+
+          <h1 class="fromto">
+            <span class="fromto__leg">
+              <span class="lbl">From</span>
+              <span class="big">Every booking</span>
+            </span>
+            <span class="fromto__route" aria-hidden="true">
+              <svg class="route route--h" viewBox="0 0 160 60" preserveAspectRatio="none" focusable="false">
+                <path pathLength="1" d="M4 50 C 50 52, 60 10, 100 12 S 150 18, 156 8" vector-effect="non-scaling-stroke" />
+              </svg>
+              <svg class="route route--v" viewBox="0 0 60 70" preserveAspectRatio="none" focusable="false">
+                <path pathLength="1" d="M10 4 C 8 30, 52 34, 50 66" vector-effect="non-scaling-stroke" />
+              </svg>
+              <i class="dot dot--start"></i><i class="dot dot--end"></i>
+            </span>
+            <span class="fromto__leg fromto__leg--to">
+              <span class="lbl">To</span>
+              <span class="big">One timeline</span>
+            </span>
+          </h1>
+
+          <p class="lede">Share a booking and Tripglass reads it for you, then lays your whole trip out as one calm timeline: flights, trains, hotels and dinners, in the order you’ll live them.</p>
+
+          <dl class="fields">
+            <div><dt>Passenger</dt><dd>You</dd></div>
+            <div><dt>Devices</dt><dd>iPhone, iPad, Mac, Watch</dd></div>
+            <div><dt>Boarding</dt><dd>Coming soon</dd></div>
+            <div><dt>Class</dt><dd>Free, Pro optional</dd></div>
+          </dl>
+
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+
+        <a class="part part--stub stub-cta" href="https://apps.apple.com/app/id6843626126">
+          <span class="stub-cta__top" aria-hidden="true">
+            <span class="field"><span class="field__k">Gate</span><span class="field__v">App Store</span></span>
+            <span class="field"><span class="field__k">Seat</span><span class="field__v">Yours</span></span>
+          </span>
+          <span class="stub-cta__btn">Coming soon on the App Store</span>
+          <span class="stub-cta__hint" aria-hidden="true">Tear along the dots</span>
+          <span class="barcode barcode--v" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="belt" aria-hidden="true">
+      <div class="belt__track">
+        <div class="belt__set">
+          <picture><source srcset="../media/art-dark/luggage.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/luggage.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/train.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/train.webp" alt="" width="460" height="394"></picture>
+          <picture><source srcset="../media/art-dark/hotel.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/hotel.webp" alt="" width="465" height="394"></picture>
+          <picture><source srcset="../media/art-dark/passport.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/passport.webp" alt="" width="458" height="394"></picture>
+          <picture><source srcset="../media/art-dark/restaurant.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/restaurant.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/car_rental.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/car_rental.webp" alt="" width="460" height="394"></picture>
+          <picture><source srcset="../media/art-dark/museum.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/museum.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/boat.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/boat.webp" alt="" width="467" height="394"></picture>
+          <picture><source srcset="../media/art-dark/weather.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/weather.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/ticket.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/ticket.webp" alt="" width="459" height="394"></picture>
+        </div>
+        <div class="belt__set">
+          <picture><source srcset="../media/art-dark/luggage.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/luggage.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/train.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/train.webp" alt="" width="460" height="394"></picture>
+          <picture><source srcset="../media/art-dark/hotel.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/hotel.webp" alt="" width="465" height="394"></picture>
+          <picture><source srcset="../media/art-dark/passport.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/passport.webp" alt="" width="458" height="394"></picture>
+          <picture><source srcset="../media/art-dark/restaurant.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/restaurant.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/car_rental.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/car_rental.webp" alt="" width="460" height="394"></picture>
+          <picture><source srcset="../media/art-dark/museum.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/museum.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/boat.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/boat.webp" alt="" width="467" height="394"></picture>
+          <picture><source srcset="../media/art-dark/weather.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/weather.webp" alt="" width="459" height="394"></picture>
+          <picture><source srcset="../media/art-dark/ticket.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/ticket.webp" alt="" width="459" height="394"></picture>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ BOOKINGS IN ============ -->
+    <section class="leg" id="bookings" aria-labelledby="h-bookings">
+      <article class="ticket reveal" data-ticket style="--tilt:-.6deg; --tilt-in:-4deg">
+        <div class="part part--main">
+          <p class="board" data-flap="BOOKINGS IN"><span class="sr-only">Bookings in</span></p>
+          <h2 id="h-bookings">Share it, snap it, and it’s on board.</h2>
+          <p>Send a booking email, PDF, screenshot or photo to Tripglass and it’s read for you. Scan boarding passes and paper confirmations with the camera. Add Wallet passes and calendar files, paste text, or drag files straight in on iPad and Mac.</p>
+          <ul class="tags" aria-label="Ways to add a booking">
+            <li>Email</li><li>PDF</li><li>Screenshot</li><li>Photo</li><li>Boarding pass</li><li>Paper confirmation</li><li>Wallet pass</li><li>Calendar file</li><li>Pasted text</li><li>Drag and drop</li>
+          </ul>
+          <p class="note"><strong>You stay in charge.</strong> You check each card before it goes in, and everything is read on your device.</p>
+        </div>
+        <div class="part part--stub">
+          <p class="stub-no" aria-hidden="true"><span>Stub</span> 01</p>
+          <picture class="sticker sticker--corner" style="--r:-10deg">
+            <source srcset="../media/art-dark/documents.webp" media="(prefers-color-scheme: dark)">
+            <img src="../media/art/documents.webp" alt="" width="459" height="394" loading="lazy" decoding="async">
+          </picture>
+          <figure class="device phone">
+            <div class="phone__body">
+              <img src="../media/screens/iphone/2-add.webp" alt="Tripglass on iPhone: the Add to trip sheet, with Scan, Photos, Files and Paste, and booking types such as flight, train, ferry and hotel." width="900" height="1955" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ YOUR DAY ============ -->
+    <section class="leg" id="day" aria-labelledby="h-day">
+      <article class="ticket ticket--flip reveal" data-ticket style="--tilt:.5deg; --tilt-in:4deg">
+        <div class="part part--main">
+          <p class="board" data-flap="YOUR DAY"><span class="sr-only">Your day</span></p>
+          <h2 id="h-day">Your day, in the order you’ll live it.</h2>
+          <p>Flights, trains, hotels, car hire, tours, restaurants and meetings become cards on one timeline, joined by a curved route line. Every time is shown in local time, with home time alongside.</p>
+
+          <div class="stops" aria-hidden="true">
+            <svg class="stops__line" viewBox="0 0 300 40" preserveAspectRatio="none" focusable="false">
+              <path pathLength="1" d="M0 20 C 30 0, 70 0, 100 20 S 170 40, 200 20 S 270 0, 300 20" vector-effect="non-scaling-stroke" />
+            </svg>
+            <i class="dot dot--start"></i><i class="dot dot--end"></i>
+            <span class="stop"><picture><source srcset="../media/art-dark/flight.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/flight.webp" alt="" width="467" height="394" loading="lazy" decoding="async"></picture><b>Flight</b></span>
+            <span class="stop"><picture><source srcset="../media/art-dark/car_rental.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/car_rental.webp" alt="" width="460" height="394" loading="lazy" decoding="async"></picture><b>Car hire</b></span>
+            <span class="stop"><picture><source srcset="../media/art-dark/hotel.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/hotel.webp" alt="" width="465" height="394" loading="lazy" decoding="async"></picture><b>Hotel</b></span>
+            <span class="stop"><picture><source srcset="../media/art-dark/restaurant.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/restaurant.webp" alt="" width="459" height="394" loading="lazy" decoding="async"></picture><b>Dinner</b></span>
+          </div>
+
+          <ul class="punch">
+            <li>Travel time between cards, with a warning when a connection is tight</li>
+            <li>A map of the day, and the weather where you’ll be</li>
+            <li>Ideas for places you might go, kept beside the plan</li>
+            <li>Reminders for online check-in, time to leave and hotel check-out</li>
+            <li>Widgets, Lock Screen widgets, and your next step on Apple Watch</li>
+          </ul>
+        </div>
+        <div class="part part--stub">
+          <p class="stub-no" aria-hidden="true"><span>Stub</span> 02</p>
+          <picture class="sticker sticker--corner" style="--r:9deg">
+            <source srcset="../media/art-dark/clock.webp" media="(prefers-color-scheme: dark)">
+            <img src="../media/art/clock.webp" alt="" width="459" height="394" loading="lazy" decoding="async">
+          </picture>
+          <figure class="device phone">
+            <div class="phone__body">
+              <img src="../media/screens/iphone/1-timeline.webp" alt="Tripglass on iPhone: Thursday’s timeline in Lisbon, with a taxi, a flight and car rental pick-up joined by a route line, and amber warnings about tight connections." width="900" height="1955" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ ART BREAK ============ -->
+    <figure class="artbreak" data-parallax>
+      <img src="../media/hero/search.webp" alt="Painting: a cream Tripglass ticket over Lisbon’s rooftops at golden hour, its route line curling into glass cards for a flight and a hotel, under the words “Tripglass — Every booking, one timeline.”" width="2400" height="1600" loading="lazy" decoding="async">
+    </figure>
+
+    <!-- ============ FAMILY ============ -->
+    <section class="leg" id="family" aria-labelledby="h-family">
+      <article class="ticket ticket--wide reveal" data-ticket style="--tilt:-.5deg; --tilt-in:-4deg">
+        <div class="part part--main">
+          <p class="board" data-flap="FAMILY"><span class="sr-only">Family</span></p>
+          <h2 id="h-family">Bring the whole crew.</h2>
+          <p>Put the travellers on each booking, with their seats and rooms, so everyone knows where they’re sitting and where they’re sleeping.</p>
+          <ul class="punch">
+            <li>Passport expiry checked against the destination’s rules for British and EU passports, linked to the official source</li>
+            <li>Packing lists</li>
+            <li>Expenses in any currency, split between the group</li>
+            <li>Share a trip through iCloud, read-only or with edits</li>
+          </ul>
+        </div>
+        <div class="part part--stub">
+          <p class="stub-no" aria-hidden="true"><span>Stub</span> 03</p>
+          <picture class="sticker sticker--corner" style="--r:-8deg">
+            <source srcset="../media/art-dark/passport.webp" media="(prefers-color-scheme: dark)">
+            <img src="../media/art/passport.webp" alt="" width="458" height="394" loading="lazy" decoding="async">
+          </picture>
+          <figure class="device tablet">
+            <div class="tablet__body">
+              <img src="../media/screens/ipad/3-travellers.webp" alt="Tripglass on iPad: the Travellers sheet for a family trip to Lisbon, listing four travellers with their passports, and a note to check the destination’s advice for a child travelling with one parent." width="1800" height="1350" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ SAFETY ============ -->
+    <section class="leg" id="safety" aria-labelledby="h-safety">
+      <article class="ticket ticket--flip reveal" data-ticket style="--tilt:.6deg; --tilt-in:4deg">
+        <div class="part part--main">
+          <p class="board" data-flap="SAFETY"><span class="sr-only">Safety</span></p>
+          <h2 id="h-safety">A steady hand if things go sideways.</h2>
+          <p>An emergency card keeps the local emergency number, your insurance and your medical details in one place, and it works offline.</p>
+          <ul class="punch">
+            <li>Check-in nudges after you land</li>
+            <li>Share my trip, so someone at home can see where you should be</li>
+          </ul>
+        </div>
+        <div class="part part--stub">
+          <p class="stub-no" aria-hidden="true"><span>Stub</span> 04</p>
+          <picture class="sticker sticker--corner" style="--r:10deg">
+            <source srcset="../media/art-dark/healthcare.webp" media="(prefers-color-scheme: dark)">
+            <img src="../media/art/healthcare.webp" alt="" width="459" height="394" loading="lazy" decoding="async">
+          </picture>
+          <figure class="device phone">
+            <div class="phone__body">
+              <img src="../media/screens/iphone/6-emergency.webp" alt="Tripglass on iPhone: the emergency card for Portugal, with a Call 112 button, official sources, and travel insurance details." width="900" height="1955" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ PRIVATE ============ -->
+    <section class="leg" id="private" aria-labelledby="h-private">
+      <article class="ticket reveal" data-ticket style="--tilt:-.5deg; --tilt-in:-4deg">
+        <div class="part part--main">
+          <p class="board" data-flap="PRIVATE"><span class="sr-only">Private</span></p>
+          <h2 id="h-private">Private by design. Properly.</h2>
+          <p>There’s no account to make and no ads to see. Your trips stay on your devices and in your own iCloud, and bookings are read on the device, not on a server.</p>
+          <ul class="tags tags--quiet" aria-label="What that means">
+            <li>No account</li><li>No ads</li><li>Your own iCloud</li><li>Read on device</li>
+          </ul>
+        </div>
+        <div class="part part--stub part--stamp">
+          <p class="stub-no" aria-hidden="true"><span>Stub</span> 05</p>
+          <div class="stamp" aria-hidden="true">
+            <svg viewBox="0 0 200 200" focusable="false">
+              <defs><path id="stamp-ring" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0" /></defs>
+              <circle cx="100" cy="100" r="94" class="stamp__ring" />
+              <circle cx="100" cy="100" r="60" class="stamp__ring stamp__ring--in" />
+              <text class="stamp__arc"><textPath href="#stamp-ring" xlink:href="#stamp-ring" startOffset="0">NO ACCOUNT ✦ NO ADS ✦ NO SERVER ✦ </textPath></text>
+              <text x="100" y="94" class="stamp__big">READ ON</text>
+              <text x="100" y="120" class="stamp__big">DEVICE</text>
+            </svg>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ PRO ============ -->
+    <section class="leg" id="pro" aria-labelledby="h-pro">
+      <article class="ticket ticket--first ticket--flip reveal" data-ticket style="--tilt:.5deg; --tilt-in:4deg">
+        <div class="part part--main">
+          <p class="board" data-flap="PRO"><span class="sr-only">Pro</span></p>
+          <h2 id="h-pro">Fancy an upgrade? Tripglass Pro.</h2>
+          <p>Pro is optional. Everything else in Tripglass is free.</p>
+          <ul class="punch punch--cols">
+            <li>Live flight status with delay alerts, plus gates and belts where airports share them</li>
+            <li>A private forwarding email address</li>
+            <li>Expense reports, as PDF and spreadsheet</li>
+            <li>Two-way calendar sync</li>
+            <li>Unlimited documents</li>
+            <li>Travel stats</li>
+            <li>Family Sharing</li>
+          </ul>
+        </div>
+        <div class="part part--stub">
+          <p class="stub-no" aria-hidden="true"><span>Class</span> First</p>
+          <picture class="sticker sticker--corner" style="--r:-9deg">
+            <source srcset="../media/art-dark/flight.webp" media="(prefers-color-scheme: dark)">
+            <img src="../media/art/flight.webp" alt="" width="467" height="394" loading="lazy" decoding="async">
+          </picture>
+          <figure class="device phone">
+            <div class="phone__body">
+              <img src="../media/screens/iphone/3-card.webp" alt="Tripglass on iPhone: a Larnaca to Lisbon flight card showing On time, with Live status for delays, gate changes and baggage belts, part of Tripglass Pro." width="900" height="1955" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ DEVICES ============ -->
+    <section class="departures" id="devices" aria-labelledby="h-devices">
+      <div class="departures__inner reveal-soft">
+        <p class="board board--lg" data-flap="DEPARTURES"><span class="sr-only">Departures</span></p>
+        <h2 id="h-devices">One trip, on every screen.</h2>
+
+        <table class="dtable">
+          <caption class="sr-only">Devices Tripglass runs on</caption>
+          <thead>
+            <tr><th scope="col" class="c-flt">Flight</th><th scope="col">Destination</th><th scope="col" class="c-gate">Gate</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="c-flt">TG 01</td><th scope="row"><span class="dest">iPhone</span><span class="via">Timeline, widgets and Lock Screen widgets</span></th><td class="c-gate">App Store</td><td><span class="status">Coming soon</span></td></tr>
+            <tr><td class="c-flt">TG 02</td><th scope="row"><span class="dest">iPad</span><span class="via">The big-screen plan; drag files straight in</span></th><td class="c-gate">App Store</td><td><span class="status">Coming soon</span></td></tr>
+            <tr><td class="c-flt">TG 03</td><th scope="row"><span class="dest">Mac</span><span class="via">Timeline, map and ideas side by side; drag files in</span></th><td class="c-gate">App Store</td><td><span class="status">Coming soon</span></td></tr>
+            <tr><td class="c-flt">TG 04</td><th scope="row"><span class="dest">Apple Watch</span><span class="via">Your next step, on your wrist</span></th><td class="c-gate">App Store</td><td><span class="status">Coming soon</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="gallery" aria-label="Tripglass on each device">
+        <li class="gstub gstub--mac reveal" style="--tilt:-.6deg; --tilt-in:-3deg">
+          <figure class="device mac">
+            <div class="mac__lid"><img src="../media/screens/mac/1-timeline.webp" alt="Tripglass on Mac: trips in a sidebar, Thursday’s timeline in the middle and the day’s route on a map of Lisbon." width="2000" height="1250" loading="lazy" decoding="async"></div>
+            <div class="mac__base"></div>
+          </figure>
+          <p class="gstub__label"><span>TG 03</span> Mac</p>
+        </li>
+        <li class="gstub gstub--ipad reveal" style="--tilt:.5deg; --tilt-in:3deg">
+          <figure class="device tablet">
+            <div class="tablet__body"><img src="../media/screens/ipad/1-timeline.webp" alt="Tripglass on iPad: the trip timeline beside a map of the day." width="1800" height="1350" loading="lazy" decoding="async"></div>
+          </figure>
+          <p class="gstub__label"><span>TG 02</span> iPad</p>
+        </li>
+        <li class="gstub gstub--iphone reveal" style="--tilt:-.5deg; --tilt-in:-3deg">
+          <figure class="device phone">
+            <div class="phone__body"><img src="../media/screens/iphone/4-map.webp" alt="Tripglass on iPhone: a map of Thursday in Lisbon with numbered stops joined by a dotted route." width="900" height="1955" loading="lazy" decoding="async"></div>
+          </figure>
+          <p class="gstub__label"><span>TG 01</span> iPhone</p>
+        </li>
+        <li class="gstub gstub--watch reveal" style="--tilt:.6deg; --tilt-in:3deg">
+          <figure class="device watch">
+            <div class="watch__strap watch__strap--top"></div>
+            <div class="watch__case"><img src="../media/screens/watch-next.webp" alt="Tripglass on Apple Watch: next flight, Larnaca to Lisbon, leaves in 39:52, on time." width="422" height="514" loading="lazy" decoding="async"></div>
+            <div class="watch__strap watch__strap--bottom"></div>
+          </figure>
+          <p class="gstub__label"><span>TG 04</span> Watch</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ FINAL CALL ============ -->
+    <section class="final" aria-labelledby="h-final">
+      <div class="ticket ticket--final reveal" data-ticket style="--tilt:-.4deg; --tilt-in:-3deg">
+        <div class="part part--main">
+          <p class="board" data-flap="FINAL CALL"><span class="sr-only">Final call</span></p>
+          <h2 id="h-final">Your next trip, all on one ticket.</h2>
+          <p>Tripglass is on its way to the App Store, for iPhone, iPad, Mac and Apple Watch.</p>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+        <a class="part part--stub stub-cta" href="https://apps.apple.com/app/id6843626126">
+          <span class="stub-cta__top" aria-hidden="true">
+            <span class="field"><span class="field__k">Gate</span><span class="field__v">App Store</span></span>
+          </span>
+          <span class="stub-cta__btn">Coming soon on the App Store</span>
+          <span class="stub-cta__hint" aria-hidden="true">Tear along the dots</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="../media/icon-512.webp" alt="" width="32" height="32" loading="lazy">
+    <p>© 2026 Tripglass · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="mailto:support@tripglass.app">Support</a></p>
+    <p class="footer__mail"><a href="mailto:support@tripglass.app">support@tripglass.app</a></p>
+  </footer>
+</body>
+</html>
