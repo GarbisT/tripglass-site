@@ -394,7 +394,9 @@
   </div>
 
   <div class="devices-stack reveal" aria-hidden="true">
-    <div class="dev dev-mac"><img src="../media/screens/mac/1-timeline.webp" width="2000" height="1250" loading="lazy" decoding="async" alt=""></div>
+    <div class="dev dev-mac">
+      <div class="macbook"><div class="macbook-lid"><div class="macbook-screen"><img src="../media/screens/mac/1-timeline.webp" width="2000" height="1250" loading="lazy" decoding="async" alt=""></div></div><div class="macbook-base"></div></div>
+    </div>
     <div class="dev dev-ipad">
       <div class="ipad"><div class="ipad-body"><div class="ipad-screen"><img src="../media/screens/ipad/1-timeline.webp" width="1800" height="1350" loading="lazy" decoding="async" alt=""></div></div></div>
     </div>
@@ -442,12 +444,34 @@
 
   <div class="pro-grid" data-stagger>
     <article class="pro-card pro-hero glass lift reveal">
-      <div class="pro-hero-copy">
-        <span class="pro-badge">Pro</span>
-        <h3>Live flight status</h3>
-        <p>With yearly or monthly Pro: delay alerts, plus gates and baggage belts where airports share them.</p>
+      <div class="pro-hero-in">
+        <div class="pro-hero-copy">
+          <span class="pro-badge">Pro</span>
+          <h3>Live flight status</h3>
+          <p>With yearly or monthly Pro: delay alerts, plus gates and baggage belts where airports share them.</p>
+        </div>
+        <div class="lf" role="img" aria-label="Example: a notification says flight TP 1311 is delayed 35 minutes and now leaves at 07:15. Below it, the flight’s live card shows it in the air from Larnaca to Lisbon, 35 minutes late, landing at 10:50 instead of 10:15, at terminal 1.">
+          <div class="lf-note" aria-hidden="true">
+            <img class="lf-app" src="../media/icon-512.webp" width="512" height="512" loading="lazy" decoding="async" alt="">
+            <div class="lf-note-text">
+              <p class="lf-note-head"><b>TP 1311 is delayed 35 min</b><span>2h ago</span></p>
+              <p>Now leaving at 07:15.</p>
+            </div>
+          </div>
+          <div class="lf-card" aria-hidden="true">
+            <div class="lf-top">
+              <span class="lf-flight"><span class="lf-ico"><svg viewBox="0 0 24 24"><path d="M21 15.5v-1.8l-8-5V3.2a1.5 1.5 0 0 0-3 0v5.5l-8 5v1.8l8-2.5v5.2l-2 1.5v1.3l3.5-1 3.5 1v-1.3l-2-1.5V13z" fill="currentColor" transform="rotate(90 12 12)"/></svg></span>TP 1311</span>
+              <span class="lf-status">In the air · 35 min late</span>
+            </div>
+            <div class="lf-route">
+              <div class="lf-end"><span class="lf-code">LCA</span><span class="lf-time">07:15</span><s>06:40</s></div>
+              <div class="lf-track"><span class="lf-fill"></span><span class="lf-plane"><svg viewBox="0 0 24 24"><path d="M21 15.5v-1.8l-8-5V3.2a1.5 1.5 0 0 0-3 0v5.5l-8 5v1.8l8-2.5v5.2l-2 1.5v1.3l3.5-1 3.5 1v-1.3l-2-1.5V13z" fill="currentColor" transform="rotate(90 12 12)"/></svg></span></div>
+              <div class="lf-end lf-end--to"><span class="lf-code">LIS</span><span class="lf-time">10:50</span><s>10:15</s></div>
+            </div>
+            <div class="lf-foot"><span>Larnaca → Lisbon</span><span>Lands in 1 h 52 min · T1</span></div>
+          </div>
+        </div>
       </div>
-      <div class="pro-hero-art" aria-hidden="true"><picture><source srcset="../media/art-dark/flight.webp" media="(prefers-color-scheme: dark)"><img src="../media/art/flight.webp" width="467" height="394" loading="lazy" decoding="async" alt=""></picture></div>
     </article>
     <article class="pro-card glass lift reveal">
       <span class="pro-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span>

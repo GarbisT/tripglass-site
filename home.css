@@ -547,3 +547,30 @@ html.js .reveal.lift {
 .store-badge--nav img { height: 40px; }
 .store-badge--large img { height: 56px; }
 .store-badge:focus-visible { border-radius: 12px; }
+
+/* ---------- MacBook frame for the devices section, in the same finish as the iPad, iPhone and Watch ---------- */
+.mac--framed { container-type: inline-size; }
+.mac--framed .mac-lid {
+  position: relative; margin: 0 6%; padding: 1.5cqi 1.5cqi 2.1cqi;
+  border-radius: 2.6cqi 2.6cqi .6cqi .6cqi;
+  background: linear-gradient(150deg, #403438, #161012 55%, #2C2327);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16), 0 44px 70px -34px rgba(90, 35, 25, .6), 0 12px 24px -14px rgba(90, 35, 25, .35);
+}
+.mac--framed .mac-lid::before { /* camera */
+  content: ""; position: absolute; top: .55cqi; left: 50%; width: .55cqi; height: .55cqi; margin-left: -.275cqi;
+  border-radius: 50%; background: #0E0A0B; box-shadow: inset 0 0 0 .12cqi #3A2F33;
+}
+.mac--framed img { border-radius: .7cqi; box-shadow: none; }
+.mac--framed .mac-base {
+  position: relative; height: 1.9cqi; border-radius: .2cqi .2cqi 2.4cqi 2.4cqi / .2cqi .2cqi 1.9cqi 1.9cqi;
+  background: linear-gradient(180deg, #6A585E 0%, #3A2F33 40%, #1E171A 100%);
+  box-shadow: 0 1.2cqi 2.4cqi -1cqi rgba(40, 15, 10, .45);
+}
+.mac--framed .mac-base::before { /* the thumb notch */
+  content: ""; position: absolute; top: 0; left: 50%; width: 14%; height: 42%; transform: translateX(-50%);
+  border-radius: 0 0 1cqi 1cqi; background: #241C1F;
+}
+@media (prefers-color-scheme: dark) {
+  .mac--framed .mac-lid { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2), 0 44px 70px -30px rgba(0, 0, 0, .8), 0 0 60px -20px rgba(255, 138, 31, .25); }
+  .mac--framed img { box-shadow: none; }
+}

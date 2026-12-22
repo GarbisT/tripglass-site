@@ -346,6 +346,30 @@ h1 {
 .watch-screen { position: relative; overflow: hidden; border-radius: 15cqi; aspect-ratio: 422 / 514; background: #000; padding: 5% 6.5%; } /* black border, so text isn't at the edge */
 .watch-screen img { width: 100%; height: 100%; object-fit: contain; }
 
+/* MacBook: the same frame colours as the iPad, iPhone and Watch */
+.macbook { container-type: inline-size; position: relative; }
+.macbook-lid {
+  position: relative; margin: 0 6%; padding: 1.5cqi 1.5cqi 2.1cqi;
+  border-radius: 2.6cqi 2.6cqi .6cqi .6cqi; border: .4cqi solid var(--frame); border-bottom: 0;
+  background: var(--frame-dark);
+  box-shadow: inset 0 0 0 .25cqi rgba(255, 255, 255, .07), var(--shadow-lg);
+}
+.macbook-lid::before { /* camera */
+  content: ""; position: absolute; top: .55cqi; left: 50%; width: .55cqi; height: .55cqi; margin-left: -.275cqi;
+  border-radius: 50%; background: #1F1F25; box-shadow: inset 0 0 0 .12cqi #2E2E36;
+}
+.macbook-screen { overflow: hidden; border-radius: .7cqi; aspect-ratio: 2000 / 1250; background: #F2F2F7; }
+.macbook-screen img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.macbook-base {
+  position: relative; height: 1.9cqi; border-radius: .2cqi .2cqi 2.4cqi 2.4cqi / .2cqi .2cqi 1.9cqi 1.9cqi;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--frame) 80%, #fff) 0%, var(--frame) 35%, color-mix(in srgb, var(--frame) 70%, #000) 100%);
+  box-shadow: 0 1.2cqi 2.4cqi -1cqi rgba(0, 0, 0, .35);
+}
+.macbook-base::before { /* the thumb notch */
+  content: ""; position: absolute; top: 0; left: 50%; width: 14%; height: 42%; transform: translateX(-50%);
+  border-radius: 0 0 1cqi 1cqi; background: color-mix(in srgb, var(--frame) 78%, #000);
+}
+
 .ipad { container-type: inline-size; position: relative; }
 .ipad-body {
   border-radius: 5.4cqi; padding: 2.8cqi; border: .55cqi solid var(--frame); background: var(--frame-dark);
@@ -513,11 +537,6 @@ h1 {
 }
 .dev { position: absolute; }
 .dev-mac { left: 9%; top: 0; width: 82%; }
-.dev-mac img {
-  width: 100%; border-radius: .9cqi;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08), 0 2px 6px rgba(58, 35, 40, .08), 0 40px 80px -30px rgba(58, 35, 40, .5);
-}
-@media (prefers-color-scheme: dark) { .dev-mac img { box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 40px 80px -30px rgba(0, 0, 0, .9); } }
 .dev-ipad { left: 0; bottom: 0; width: 40%; }
 .dev-iphone { right: 13%; bottom: 0; width: 15%; }
 .dev-watch { right: 1.6%; bottom: 6%; width: 10.2%; }
@@ -588,22 +607,18 @@ h1 {
 }
 .pro-hero h3 { font-size: clamp(26px, 3.2vw, 34px); letter-spacing: -.03em; margin-top: 14px; }
 .pro-hero p { font-size: 17px; max-width: 36ch; }
-.pro-hero-art { width: min(62%, 230px); align-self: flex-end; }
-.pro-hero-art img { width: 100%; filter: var(--art-shadow); }
 .pro-badge {
   display: inline-block; padding: 4px 10px; border-radius: 99px; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
   color: #fff; background: linear-gradient(160deg, var(--grad-a), var(--grad-b));
 }
 @media (min-width: 640px) {
   .pro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pro-hero { grid-column: span 2; flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; padding: 28px 32px; }
-  .pro-hero-art { width: 210px; align-self: center; flex: none; }
+  .pro-hero { grid-column: span 2; padding: 28px 32px; }
 }
 @media (min-width: 1024px) {
   .pro-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pro-hero { grid-row: span 1; }
 }
-@media (min-width: 1024px) and (max-width: 1180px) { .pro-hero-art { width: 150px; } }
 
 /* ---------- Closing ---------- */
 .closing { padding: clamp(40px, 8vw, 100px) var(--pad) clamp(64px, 10vw, 120px); }
@@ -705,3 +720,66 @@ h1 {
 .store-badge:focus-visible { border-radius: 12px; }
 .nav .store-badge { margin-left: auto; }
 @media (min-width: 900px) { .nav .store-badge { margin-left: 6px; } }
+
+/* ---------- Live flight status mock (Pro hero): a delay notification above the flight's live card ---------- */
+.pro-hero { container-type: inline-size; }
+.pro-hero-in { display: flex; flex-direction: column; gap: 22px; }
+@container (min-width: 640px) {
+  .pro-hero-in { flex-direction: row; align-items: center; justify-content: space-between; gap: 28px; }
+  .pro-hero-in .lf { flex: 0 1 330px; }
+}
+.lf { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 10px; font-variant-numeric: tabular-nums; }
+.lf-note, .lf-card {
+  color: #F5F3F7; border-radius: 20px;
+  background: rgba(28, 26, 32, .82);
+  -webkit-backdrop-filter: blur(20px) saturate(160%); backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 18px 34px -20px rgba(20, 10, 15, .7);
+}
+.lf-note { display: flex; gap: 11px; align-items: flex-start; padding: 11px 13px; }
+.lf-app { width: 34px; height: 34px; border-radius: 22.5%; flex: none; }
+.lf-note-text { min-width: 0; flex: 1; }
+.pro-card .lf p { margin: 0; color: inherit; font-size: 14px; line-height: 1.3; max-width: none; }
+.lf-note-head { display: flex; gap: 8px; justify-content: space-between; align-items: baseline; }
+.lf-note-head b { font-weight: 650; }
+.lf-note-head span { flex: none; font-size: 12.5px; color: rgba(245, 243, 247, .55); }
+.lf-card { padding: 14px 16px 13px; }
+.lf-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px; }
+.lf-flight { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; letter-spacing: .01em; }
+.lf-ico { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: rgba(255, 159, 10, .18); color: #FFB340; }
+.lf-ico svg { width: 15px; height: 15px; }
+.lf-status { font-weight: 650; color: #FFB340; white-space: nowrap; }
+.lf-route { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; margin-top: 12px; }
+.lf-end { display: grid; justify-items: start; line-height: 1.1; }
+.lf-end--to { justify-items: end; }
+.lf-code { font-size: 26px; font-weight: 800; letter-spacing: -.02em; }
+.lf-time { margin-top: 4px; font-size: 15px; font-weight: 650; color: #FFB340; }
+.lf-end s { font-size: 12.5px; color: rgba(245, 243, 247, .5); }
+.lf-track { position: relative; height: 24px; }
+.lf-track::before { /* the dotted route still to fly */
+  content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dotted rgba(245, 243, 247, .32); transform: translateY(-50%);
+}
+.lf-fill { position: absolute; left: 0; top: 50%; height: 3px; width: 58%; border-radius: 2px; transform: translateY(-50%); background: #FFB340; transition: width 1.8s var(--ease) .25s; }
+.lf-plane { position: absolute; top: 50%; left: 58%; width: 26px; height: 26px; margin-left: -13px; transform: translateY(-50%); color: #FFB340; transition: left 1.8s var(--ease) .25s; }
+.lf-plane svg { width: 100%; height: 100%; display: block; }
+.pro-hero.pending .lf-fill { width: 0; }
+.pro-hero.pending .lf-plane { left: 0; }
+.lf-foot { display: flex; justify-content: space-between; gap: 10px; margin-top: 11px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .09); font-size: 12.5px; color: rgba(245, 243, 247, .62); }
+.lf-foot span:last-child { text-align: right; }
+@media (prefers-reduced-motion: reduce) { .lf-fill, .lf-plane { transition: none; } }
+/* The mock's text shrinks to fit narrow phones instead of wrapping or growing the cards */
+.lf { container-type: inline-size; }
+.lf-note-head b, .lf-flight, .lf-status, .lf-foot span { white-space: nowrap; }
+.pro-card .lf p { font-size: clamp(11.5px, 4.1cqi, 14px); }
+.lf-note-head span { font-size: clamp(10.5px, 3.6cqi, 12.5px); }
+.lf-top { font-size: clamp(10.5px, 4cqi, 13.5px); }
+.lf-code { font-size: clamp(19px, 8cqi, 26px); }
+.lf-time { font-size: clamp(12.5px, 4.6cqi, 15px); }
+.lf-end s, .lf-foot { font-size: clamp(10px, 3.75cqi, 12.5px); }
+@container (max-width: 300px) {
+  .lf-note, .lf-card { padding-inline: 11px; }
+  .lf-note { gap: 9px; }
+  .lf-app { width: 28px; height: 28px; }
+  .lf-route { gap: 8px; }
+  .pro-card .lf .lf-note-head { font-size: 10.5px; gap: 6px; }
+  .lf-note-head span { font-size: 9.5px; }
+}
