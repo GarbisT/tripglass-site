@@ -153,14 +153,14 @@ a { color: inherit; }
   pointer-events: auto;
   max-width: var(--max); margin-inline: auto;
   display: flex; align-items: center; gap: 12px;
-  padding: 7px 7px 7px 12px; border-radius: 999px;
+  padding: 7px 7px 7px 12px; border-radius: 15px; /* the badge's corner (8px) plus the 7px inset */
   transition: background-color .4s;
 }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: -.01em; margin-right: auto; min-width: 0; }
 .brand img { width: 30px; height: 30px; border-radius: 8px; flex: none; }
 .nav-links { display: none; gap: 4px; }
 .nav.scrolled .nav-inner { background: var(--glass-strong); }
-.nav-links a { text-decoration: none; font-size: 15px; font-weight: 550; padding: 8px 12px; border-radius: 999px; transition: background-color .3s; }
+.nav-links a { text-decoration: none; font-size: 15px; font-weight: 550; padding: 8px 12px; border-radius: 8px; transition: background-color .3s; }
 .nav-links a:hover { background: rgba(194, 65, 12, .10); }
 .hide-s { display: none; }
 @media (min-width: 480px) { .hide-s { display: inline; } }
@@ -413,7 +413,7 @@ h2 {
   background: var(--band);
 }
 .watch-body { position: relative; width: var(--w); padding: calc(var(--w) * .075); border-radius: calc(var(--w) * .27); }
-.watch-body img { display: block; width: 100%; height: auto; border-radius: calc(var(--w) * .17); }
+.watch-body img { display: block; width: 100%; height: auto; padding: 5% 6.5%; background: #000; border-radius: calc(var(--w) * .17); } /* the watch face's black border, so text isn't at the edge */
 .watch-body::after {                         /* crown */
   content: ""; position: absolute; right: calc(var(--w) * -.05); top: 22%;
   width: calc(var(--w) * .06); height: calc(var(--w) * .17);

@@ -897,7 +897,7 @@ html:not(.js) .board::after {
   background: linear-gradient(150deg, #4a4a50, #18181a 40%, #2c2c30);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18), 0 0 0 1.5px #77777d, 0 22px 30px -14px rgba(40, 10, 10, .45);
 }
-.watch__case img { border-radius: 19cqi; }
+.watch__case img { border-radius: 19cqi; padding: 5% 6.5%; background: #000; } /* the watch face's black border, so text isn't at the edge */
 .watch__case::after {
   content: "";
   position: absolute;
