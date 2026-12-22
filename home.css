@@ -540,3 +540,10 @@ html.js .reveal.lift {
 .support-card a { color: inherit; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 /* Same dusk colour as the end of the journey and the footer, so the page runs on without a band. */
 .support { background: radial-gradient(circle, var(--dot) 1px, transparent 1.6px) 0 0 / 22px 22px, var(--g4); }
+
+/* ---------- App Store badge (Apple's artwork, unchanged: no tilt, no animation) ---------- */
+.store-badge { display: inline-block; flex: none; line-height: 0; border-radius: 9px; }
+.store-badge img { display: block; width: auto; height: 52px; }
+.store-badge--nav img { height: 40px; }
+.store-badge--large img { height: 56px; }
+.store-badge:focus-visible { border-radius: 12px; }

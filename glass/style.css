@@ -205,7 +205,7 @@ h1 {
   padding-bottom: .06em; /* keep descenders inside the clip */
 }
 .hero-lead { margin-top: 22px; max-width: 640px; font-size: clamp(18px, 2.2vw, 22px); line-height: 1.45; color: var(--ink-2); text-wrap: pretty; }
-.cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+.cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 30px; }
 .hero-note { margin-top: 18px; font-size: 15px; color: var(--ink-3); }
 
 /* Entrance (motion only) */
@@ -696,3 +696,12 @@ h1 {
   .t-ideas { flex-direction: column; align-items: stretch; }
   .t-ideas .tile-art { order: 0; margin: 0 0 18px; }
 }
+
+/* ---------- App Store badge (Apple's artwork, unchanged: no tilt, no animation) ---------- */
+.store-badge { display: inline-block; flex: none; line-height: 0; border-radius: 9px; }
+.store-badge img { display: block; width: auto; height: 52px; }
+.store-badge--nav img { height: 40px; }
+.store-badge--large img { height: 58px; }
+.store-badge:focus-visible { border-radius: 12px; }
+.nav .store-badge { margin-left: auto; }
+@media (min-width: 900px) { .nav .store-badge { margin-left: 6px; } }

@@ -529,8 +529,6 @@ a { color: inherit; }
   cursor: pointer;
 }
 .stub-cta:focus-visible { outline-offset: -6px; border-radius: 0 var(--radius) var(--radius) 0; }
-.stub-cta:hover,
-.stub-cta:focus-visible { transform: rotate(4.5deg) translate(8px, -2px); }
 
 .stub-cta__top { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 .field { display: block; }
@@ -545,24 +543,6 @@ a { color: inherit; }
 }
 .field__v { display: block; font-weight: 900; font-size: 1.25rem; letter-spacing: -.02em; line-height: 1.2; }
 
-.stub-cta__btn {
-  display: block;
-  padding: 16px 18px;
-  border-radius: 16px;
-  background: var(--ink);
-  color: #F7E9CF;
-  font-weight: 800;
-  font-size: clamp(1.02rem, .9rem + .35vw, 1.22rem);
-  line-height: 1.2;
-  letter-spacing: -.01em;
-  text-align: center;
-  text-wrap: balance;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 10px 20px rgba(58, 35, 40, .25);
-  transition: background-color .25s;
-}
-.stub-cta:hover .stub-cta__btn,
-.stub-cta:focus-visible .stub-cta__btn { background: var(--red-2); }
-
 .stub-cta__hint {
   font-family: var(--mono);
   font-size: .74rem;
@@ -575,9 +555,6 @@ a { color: inherit; }
 .ticket--hero .stub-cta .barcode--v { align-self: flex-end; }
 
 @media (max-width: 899px) {
-  .stub-cta { transform-origin: 100% 0; }
-  .stub-cta:hover,
-  .stub-cta:focus-visible { transform: rotate(-2.5deg) translate(-2px, 8px); }
   .stub-cta:focus-visible { border-radius: 0 0 var(--radius) var(--radius); }
   .ticket--hero .stub-cta .barcode--v { display: none; }
 }
@@ -1301,3 +1278,7 @@ html.js .reveal.in .stops__line { clip-path: inset(-20px -20px -20px -20px); }
 /* a device that isn't out yet */
 .status--soon { color: rgba(247, 233, 207, .62); }
 .status--soon::before { box-shadow: none; animation: none; }
+
+/* App Store badge: Apple's artwork, so its tickets stay level and nothing tilts or animates it */
+.ticket--flat { --tilt: 0deg !important; --tilt-in: 0deg !important; }
+.stub-cta__badge { display: block; width: auto; height: 52px; max-width: 100%; align-self: flex-start; }
